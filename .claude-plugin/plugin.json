@@ -1,0 +1,23 @@
+{
+  "name": "demofy",
+  "version": "1.0.0",
+  "description": "Codebase-verified interactive product demos and animated feature illustrations for websites and SaaS applications, complete with fixed-canvas mobile scaling, static audit scripts, and a dedicated demo-reviewer watcher agent.",
+  "author": {
+    "name": "Abenezer",
+    "url": "https://github.com/abenezer101"
+  },
+  "homepage": "https://github.com/abenezer101/demofy",
+  "repository": "https://github.com/abenezer101/demofy",
+  "license": "MIT",
+  "keywords": [
+    "interactive-demo",
+    "saas",
+    "landing-page",
+    "product-showcase",
+    "animation",
+    "visual-review",
+    "agent-skill"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

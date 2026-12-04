@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/demofy-banner.jpg" alt="Demofy — Codebase-Verified Interactive Product Demos" width="100%" />
+</p>
+
 # Demofy
 
 **Build codebase-verified, auto-playing interactive product demos for any website or SaaS application — complete with an autonomous visual reviewer agent.**
@@ -25,6 +29,8 @@ Most AI-generated landing page demos look fake, drift from the real product, lea
 
 ```text
 demofy/
+├── assets/
+│   └── demofy-banner.jpg                           # README hero banner
 ├── plugin.json                                     # Google Antigravity plugin manifest
 ├── .claude-plugin/
 │   ├── plugin.json                                 # Claude Code plugin manifest

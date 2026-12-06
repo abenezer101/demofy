@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official marketplace for Demofy by Abenezer (@abenezer101) — build codebase-verified interactive product demos with an autonomous visual reviewer agent.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "demofy",
       "source": "./",
       "description": "Build codebase-verified, auto-playing interactive product demos and animated feature illustrations for websites and SaaS apps, with proportional mobile scaling, static audit scripts, and an agentic watch-review-fix loop.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Abenezer",
         "url": "https://github.com/abenezer101"

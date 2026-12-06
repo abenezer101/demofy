@@ -6,14 +6,14 @@ description: >-
   proportional scaling architecture for mobile fidelity, zero-auth presentational
   isolation, realistic micro-interactions, static audit scripts, and an agentic
   watch-review-fix loop that invokes a visual reviewer subagent to inspect and
-  refine live playback. Use when creating hero product demos, feature showcase
-  animations, replacing static illustrations with live UI demos, or auditing
-  existing interactive demos.
+  refine live playback. Triggered by `/demofy` or when creating hero product
+  demos, feature showcase animations, replacing static illustrations with live
+  UI demos, or auditing existing interactive demos.
 license: MIT
 metadata:
   author: Abenezer (@abenezer101)
   github: https://github.com/abenezer101/demofy
-  version: "1.0.0"
+  version: "1.1.0"
   category: frontend-engineering
   tags:
     - interactive-demo

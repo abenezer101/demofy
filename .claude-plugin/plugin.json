@@ -1,6 +1,6 @@
 {
   "name": "demofy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Codebase-verified interactive product demos and animated feature illustrations for websites and SaaS applications, complete with fixed-canvas mobile scaling, static audit scripts, and a dedicated demo-reviewer watcher agent.",
   "author": {
     "name": "Abenezer",
@@ -19,5 +19,6 @@
     "agent-skill"
   ],
   "skills": "./skills/",
+  "commands": "./commands/",
   "agents": "./agents/"
 }

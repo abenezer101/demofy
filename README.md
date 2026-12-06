@@ -37,6 +37,8 @@ demofy/
 │   └── marketplace.json                            # Claude Marketplace catalog manifest
 ├── agents/
 │   └── demo-reviewer.md                            # Dedicated Watcher & Reviewer subagent
+├── commands/
+│   └── demofy.md                                   # `/demofy` slash command entrypoint
 ├── skills/
 │   └── building-interactive-demos/
 │       ├── SKILL.md                                # Core 7-phase skill instructions
@@ -84,7 +86,37 @@ Or copy manually into your workspace:
 - **As a standalone skill**: copy `skills/building-interactive-demos/` to `.agents/skills/building-interactive-demos/`
 
 ### Direct ZIP Download
-Download `demofy-v1.0.0.zip` from GitHub Releases (or generate it locally with `python skills/building-interactive-demos/scripts/package_skill.py`) and extract into `.agents/plugins/` or `.claude/plugins/`.
+Download `demofy-v1.1.0.zip` from GitHub Releases (or generate it locally with `python skills/building-interactive-demos/scripts/package_skill.py`) and extract into `.agents/plugins/` or `.claude/plugins/`.
+
+---
+
+## Usage
+
+### 1. Trigger with `/demofy`
+Use the `/demofy` slash command in Claude Code, Google Antigravity, Cursor, or Codex to invoke the `building-interactive-demos` skill directly:
+
+```text
+/demofy build an interactive hero demo for our landing page
+/demofy replace the static illustration on /features/flashcards with a live animated demo
+/demofy refactor our mobile product demo to use proportional scaling
+/demofy audit src/components/hero
+```
+
+### 2. Trigger via Natural Language
+Because Demofy follows the open Agent Skills specification (progressive disclosure), you can also describe what you want naturally without typing `/demofy`:
+
+- *"Build an auto-playing interactive hero product demo that matches our real dashboard."*
+- *"Replace these static feature SVGs with live animated UI demos."*
+- *"Fix our mobile product demo so it doesn't collapse or clip on phones."*
+- *"Audit our existing product demo for responsive breakpoint leaks or auth calls."*
+
+### 3. What the Agent Does Automatically
+Once triggered, your agent runs the full 7-phase workflow end-to-end:
+1. **Inspects your real app** (layout shell, navigation, design tokens, icons, and TypeScript schemas).
+2. **Scaffolds an isolated demo directory** using `ScaledDesktopCanvas`, `DemoFrame`, and `useDemoStageMachine` with zero auth/network calls and zero viewport breakpoint prefixes (`sm:`, `md:`, `lg:`, etc.).
+3. **Builds realistic micro-interactions** (typing, AI streaming, card flips, sidebars) with `IntersectionObserver`, `visibilitychange`, and `prefers-reduced-motion` guards.
+4. **Runs `audit_demo.py`** to verify zero static violations.
+5. **Spawns the `demo-reviewer` subagent** to watch live playback on Desktop (`1440×900`) and Mobile (`390×844`) and iterate (up to 3 rounds) until it returns `PASS`.
 
 ---
 

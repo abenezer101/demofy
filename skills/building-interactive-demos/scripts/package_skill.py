@@ -28,6 +28,7 @@ def validate_skill_package(root: Path) -> list[str]:
         ".claude-plugin/plugin.json",
         ".claude-plugin/marketplace.json",
         "agents/demo-reviewer.md",
+        "commands/demofy.md",
         "skills/building-interactive-demos/SKILL.md",
         "README.md",
         "LICENSE",
@@ -109,7 +110,7 @@ def main() -> int:
         "--output",
         type=Path,
         default=None,
-        help="Output ZIP path (defaults to <root>/dist/demofy-v1.0.0.zip).",
+        help="Output ZIP path (defaults to <root>/dist/demofy-v<version>.zip).",
     )
     parser.add_argument(
         "--validate-only",
@@ -130,7 +131,15 @@ def main() -> int:
     if args.validate_only:
         return 0
 
-    out_path = args.output or (root / "dist" / "demofy-v1.0.0.zip")
+    version = "1.1.0"
+    plugin_json = root / "plugin.json"
+    if plugin_json.is_file():
+        try:
+            version = json.loads(plugin_json.read_text(encoding="utf-8")).get("version", version)
+        except json.JSONDecodeError:
+            pass
+
+    out_path = args.output or (root / "dist" / f"demofy-v{version}.zip")
     count = build_zip(root, out_path)
     print(f"PACKAGED {count} files -> {out_path}")
     return 0

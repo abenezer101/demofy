@@ -2,7 +2,7 @@
   <img src="./assets/demofy-banner.jpg" alt="Demofy — Codebase-Verified Interactive Product Demos" width="100%" />
 </p>
 
-# Demofy
+# Demofy 
 
 **Build codebase-verified, auto-playing interactive product demos for any website or SaaS application — complete with an autonomous visual reviewer agent.**
 
@@ -134,10 +134,12 @@ python skills/building-interactive-demos/scripts/package_skill.py
 
 ---
 
+
 ## Author
 
 **Abenezer** — [@abenezer101](https://github.com/abenezer101)
 
+[![Listed in ToolIndex](https://toolindex.org/badges/demofy.svg)](https://toolindex.org/tools/demofy/)
 ## License
 
 MIT — see [LICENSE](./LICENSE).

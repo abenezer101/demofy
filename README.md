@@ -40,7 +40,7 @@ demofy/
 ├── commands/
 │   └── demofy.md                                   # `/demofy` slash command entrypoint
 ├── skills/
-│   └── building-interactive-demos/
+│   └── demofy/
 │       ├── SKILL.md                                # Core 7-phase skill instructions
 │       ├── references/
 │       │   ├── animation-patterns.md               # Streaming, flips, sidebars, waveforms
@@ -83,17 +83,17 @@ agy plugin install https://github.com/abenezer101/demofy
 ```
 Or copy manually into your workspace:
 - **As a plugin**: copy `demofy/` to `.agents/plugins/demofy/`
-- **As a standalone skill**: copy `skills/building-interactive-demos/` to `.agents/skills/building-interactive-demos/`
+- **As a standalone skill**: copy `skills/demofy/` to `.agents/skills/demofy/`
 
 ### Direct ZIP Download
-Download `demofy-v1.1.0.zip` from GitHub Releases (or generate it locally with `python skills/building-interactive-demos/scripts/package_skill.py`) and extract into `.agents/plugins/` or `.claude/plugins/`.
+Download `demofy-v1.2.0.zip` from GitHub Releases (or generate it locally with `python skills/demofy/scripts/package_skill.py`) and extract into `.agents/plugins/` or `.claude/plugins/`.
 
 ---
 
 ## Usage
 
 ### 1. Trigger with `/demofy`
-Use the `/demofy` slash command in Claude Code, Google Antigravity, Cursor, or Codex to invoke the `building-interactive-demos` skill directly:
+Use the `/demofy` slash command in Claude Code, Google Antigravity, Cursor, or Codex to invoke the `demofy` skill directly:
 
 ```text
 /demofy build an interactive hero demo for our landing page
@@ -124,12 +124,12 @@ Once triggered, your agent runs the full 7-phase workflow end-to-end:
 
 ### Static Demo Auditor
 ```bash
-python skills/building-interactive-demos/scripts/audit_demo.py <path-to-demo-dir>
+python skills/demofy/scripts/audit_demo.py <path-to-demo-dir>
 ```
 
 ### Validate & Package Distributable ZIP
 ```bash
-python skills/building-interactive-demos/scripts/package_skill.py
+python skills/demofy/scripts/package_skill.py
 ```
 
 ---

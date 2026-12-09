@@ -1,5 +1,5 @@
 ---
-name: building-interactive-demos
+name: demofy
 description: >-
   Builds codebase-verified, auto-playing interactive product demos and animated
   feature illustrations for websites and SaaS applications. Includes a fixed-canvas
@@ -13,7 +13,7 @@ license: MIT
 metadata:
   author: Abenezer (@abenezer101)
   github: https://github.com/abenezer101/demofy
-  version: "1.1.0"
+  version: "1.2.0"
   category: frontend-engineering
   tags:
     - interactive-demo
@@ -136,8 +136,8 @@ Static screenshots feel dead; chaotic animations feel cheap. Use purposeful, dom
 Run the bundled static auditor against your demo directory before visual review:
 
 ```bash
-python skills/building-interactive-demos/scripts/audit_demo.py --help
-python skills/building-interactive-demos/scripts/audit_demo.py <path-to-demo-dir>
+python skills/demofy/scripts/audit_demo.py --help
+python skills/demofy/scripts/audit_demo.py <path-to-demo-dir>
 ```
 
 The auditor checks for:
@@ -169,8 +169,8 @@ After type-checking (`tsc --noEmit` or project build) and passing the static aud
 To validate and package this skill into a distributable ZIP for registries or manual sharing:
 
 ```bash
-python skills/building-interactive-demos/scripts/package_skill.py --help
-python skills/building-interactive-demos/scripts/package_skill.py
+python skills/demofy/scripts/package_skill.py --help
+python skills/demofy/scripts/package_skill.py
 ```
 
 For publishing to Claude Marketplace, `skills.sh`, and Google Antigravity, see [references/registry-publishing.md](./references/registry-publishing.md).

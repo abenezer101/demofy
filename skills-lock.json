@@ -1,10 +1,10 @@
 {
   "version": 1,
   "skills": {
-    "building-interactive-demos": {
+    "demofy": {
       "source": "abenezer101/demofy",
       "sourceType": "github",
-      "skillPath": "skills/building-interactive-demos/SKILL.md",
+      "skillPath": "skills/demofy/SKILL.md",
       "computedHash": "8af11b04bdda2cf94fe4c0e043596f87ee146356f6b21f76435bfe867dfd3ab1"
     }
   }

@@ -29,7 +29,7 @@ def validate_skill_package(root: Path) -> list[str]:
         ".claude-plugin/marketplace.json",
         "agents/demo-reviewer.md",
         "commands/demofy.md",
-        "skills/building-interactive-demos/SKILL.md",
+        "skills/demofy/SKILL.md",
         "README.md",
         "LICENSE",
     ]
@@ -51,7 +51,7 @@ def validate_skill_package(root: Path) -> list[str]:
                 errors.append(f"Invalid JSON in {rel}: {exc}")
 
     # Validate SKILL.md frontmatter & line limit
-    skill_md = root / "skills/building-interactive-demos/SKILL.md"
+    skill_md = root / "skills/demofy/SKILL.md"
     if skill_md.is_file():
         content = skill_md.read_text(encoding="utf-8")
         lines = content.splitlines()
@@ -131,7 +131,7 @@ def main() -> int:
     if args.validate_only:
         return 0
 
-    version = "1.1.0"
+    version = "1.2.0"
     plugin_json = root / "plugin.json"
     if plugin_json.is_file():
         try:
